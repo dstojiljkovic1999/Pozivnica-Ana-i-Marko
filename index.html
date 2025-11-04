@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pozivnica — Ana & Marko</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome (bez CORS problema) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Efekat latica -->
+  <div id="petals-container"></div>
+
+  <div class="hero-section">
+    <h1 class="fade-in">Ana <span>&</span> Marko</h1>
+    <p class="fade-in delay1">Venčanje — 4. jun 2022.</p>
+    <button id="scrollDown" class="fade-in delay2"><i class="fa-solid fa-heart"></i> Pogledaj pozivnicu</button>
+  </div>
+
+  <section class="invitation">
+    <div class="card fade-scroll">
+      <h2>Dragi naši,</h2>
+      <p>Sa velikom radošću želimo da podelimo s vama trenutak kada smo postali jedno. Hvala što ste bili deo našeg dana ljubavi.</p>
+    </div>
+
+    <div class="card fade-scroll">
+      <i class="fa-solid fa-church icon"></i>
+      <h3>Crkveno venčanje</h3>
+      <p>Crkva Svetog Save, Beograd</p>
+      <p>Subota, 4. jun 2024. u 14:00h</p>
+    </div>
+
+    <div class="card fade-scroll">
+      <i class="fa-solid fa-champagne-glasses icon"></i>
+      <h3>Proslava</h3>
+      <p>Restoran “Mala Venecija”</p>
+      <p>Početak proslave u 17:30h</p>
+    </div>
+
+    <div class="card fade-scroll">
+      <i class="fa-solid fa-music icon"></i>
+      <h3>Naša pesma</h3>
+      <button id="musicBtn"><i class="fa-solid fa-play"></i> Pusti muziku</button>
+      <audio id="song" src="here comes the bride wedding song - Cordero Richard.mp3"></audio>
+    </div>
+
+    <div class="card fade-scroll">
+      <i class="fa-solid fa-clock icon"></i>
+      <h3>Trajanje naše ljubavi:</h3>
+      <p id="timerText">Učitavam...</p>
+    </div>
+
+    <footer class="fade-scroll">
+      <p>❤️ Ana & Marko — Beograd, 2024.</p>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
